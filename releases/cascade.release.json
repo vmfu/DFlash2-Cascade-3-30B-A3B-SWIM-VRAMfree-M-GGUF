@@ -1,0 +1,134 @@
+{
+ "repo": "ARRANCORE/DFlash2-Cascade-3-30B-A3B-SWIM-VRAMfree-M-GGUF",
+ "owner": "ARRANCORE",
+ "stem": "DFlash2-Cascade-3-30B-A3B-SWIM-VRAMfree-",
+ "stage_dir": "G:\\LLM\\ARRANCORE\\_cascade\\stage-pub\\DFlash2-Cascade-3-30B-A3B-SWIM-VRAMfree-M-GGUF",
+ "base_model": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+ "base_model_relation": "drafter",
+ "license": "other",
+ "license_name": "openmdw-1.1",
+ "github": "https://github.com/vmfu/DFlash2-Cascade-3-30B-A3B-SWIM-VRAMfree-M-GGUF",
+ "cards": [
+  {
+   "file": "DFlash2-Cascade-3-30B-A3B-SWIM-VRAMfree-reference-GGUF.gguf",
+   "local": "G:\\LLM\\ARRANCORE\\_cascade\\pkgtest\\DFlash2-Cascade-3-30B-A3B-SWIM-VRAMfree-reference-GGUF.gguf",
+   "sha256": "2de9735b6514d2b61c3481ec199a8646e8df8917475ad0073d1104c4d7ac88d0",
+   "size": 344117728,
+   "message": "Reference layout: the leventct DFlash2 draft converted to GGUF and quantized Q4_K (llama-quantize fallbacks Q5_0/Q4_0)"
+  },
+  {
+   "file": "DFlash2-Cascade-3-30B-A3B-SWIM-VRAMfree-L-GGUF.gguf",
+   "local": "G:\\LLM\\ARRANCORE\\_cascade\\pkgtest\\DFlash2-Cascade-3-30B-A3B-SWIM-VRAMfree-L-GGUF.gguf",
+   "sha256": "f621167dd29359477913743bff668620927af39da1ce5f0637cd4ca07333b91a",
+   "size": 307238368,
+   "message": "SWIM-L: FFN down Q3_K, gate/up Q4_0, -11.0 % drafter VRAM at parity"
+  },
+  {
+   "file": "DFlash2-Cascade-3-30B-A3B-SWIM-VRAMfree-M-GGUF.gguf",
+   "local": "G:\\LLM\\ARRANCORE\\_cascade\\pkgtest\\DFlash2-Cascade-3-30B-A3B-SWIM-VRAMfree-M-GGUF.gguf",
+   "sha256": "83ab72feac3a292bc9dbd790d30c22460959502ec06e273ba811d50eea10c0ba",
+   "size": 257274624,
+   "message": "SWIM-M: swim-m: attn_out=iq3_xxs@imx-onpolicy-u, attn_qkv=iq4_nl@imx-onpolicy-u, fc=iq4_nl@imx-onpolicy-u, conv=iq4_nl@imx-onpolicy-u, sel_hidden=iq4_nl@imx-onpolicy-u, sel=q3_k, ffn_down=iq2_xxs@imx-onpolicy-u, ffn_gate_up=iq4_nl@imx-onpolicy-u"
+  },
+  {
+   "file": "DFlash2-Cascade-3-30B-A3B-SWIM-VRAMfree-candidate-combo3-GGUF.gguf",
+   "local": "G:\\LLM\\ARRANCORE\\_cascade\\pkgtest\\DFlash2-Cascade-3-30B-A3B-SWIM-VRAMfree-candidate-combo3-GGUF.gguf",
+   "sha256": "20edb49c1801a52ab51bb589465463b0b3e9193f33eb1920801c8dbc1f289f78",
+   "size": 259941120,
+   "message": "Measured candidate (not recommended): Q3_K/Q4_0 instead of the IQ types, -25.0 %"
+  }
+ ],
+ "files": [
+  {
+   "src": "G:\\LLM\\ARRANCORE\\_cascade\\stage\\DFlash2-Cascade-3-30B-A3B-SWIM-VRAMfree-M-GGUF\\CHANGELOG.md",
+   "dst": "CHANGELOG.md",
+   "message": "Add CHANGELOG.md"
+  },
+  {
+   "src": "G:\\LLM\\ARRANCORE\\_cascade\\stage\\DFlash2-Cascade-3-30B-A3B-SWIM-VRAMfree-M-GGUF\\LICENSE.md",
+   "dst": "LICENSE.md",
+   "message": "Add LICENSE.md"
+  },
+  {
+   "src": "G:\\LLM\\ARRANCORE\\_cascade\\stage\\DFlash2-Cascade-3-30B-A3B-SWIM-VRAMfree-M-GGUF\\NOTICE.txt",
+   "dst": "NOTICE.txt",
+   "message": "Add NOTICE.txt"
+  },
+  {
+   "src": "G:\\LLM\\ARRANCORE\\_cascade\\stage\\DFlash2-Cascade-3-30B-A3B-SWIM-VRAMfree-M-GGUF\\README.md",
+   "dst": "README.md",
+   "message": "Add README.md"
+  },
+  {
+   "src": "G:\\LLM\\ARRANCORE\\_cascade\\stage\\DFlash2-Cascade-3-30B-A3B-SWIM-VRAMfree-M-GGUF\\card\\measurements.json",
+   "dst": "card/measurements.json",
+   "message": "Add card/measurements.json"
+  },
+  {
+   "src": "G:\\LLM\\ARRANCORE\\_cascade\\stage\\DFlash2-Cascade-3-30B-A3B-SWIM-VRAMfree-M-GGUF\\diagrams\\speed.svg",
+   "dst": "diagrams/speed.svg",
+   "message": "Add diagrams/speed.svg"
+  },
+  {
+   "src": "G:\\LLM\\ARRANCORE\\_cascade\\stage\\DFlash2-Cascade-3-30B-A3B-SWIM-VRAMfree-M-GGUF\\diagrams\\vram.svg",
+   "dst": "diagrams/vram.svg",
+   "message": "Add diagrams/vram.svg"
+  },
+  {
+   "src": "G:\\LLM\\ARRANCORE\\_cascade\\stage\\DFlash2-Cascade-3-30B-A3B-SWIM-VRAMfree-M-GGUF\\lowvram\\DFlash2-Cascade-3-30B-A3B-SWIM-VRAMfree-imatrix-onpolicy.dat",
+   "dst": "lowvram/DFlash2-Cascade-3-30B-A3B-SWIM-VRAMfree-imatrix-onpolicy.dat",
+   "message": "Add lowvram/DFlash2-Cascade-3-30B-A3B-SWIM-VRAMfree-imatrix-onpolicy.dat"
+  },
+  {
+   "src": "G:\\LLM\\ARRANCORE\\_cascade\\stage\\DFlash2-Cascade-3-30B-A3B-SWIM-VRAMfree-M-GGUF\\lowvram\\build.json",
+   "dst": "lowvram/build.json",
+   "message": "Add lowvram/build.json"
+  },
+  {
+   "src": "G:\\LLM\\ARRANCORE\\_cascade\\stage\\DFlash2-Cascade-3-30B-A3B-SWIM-VRAMfree-M-GGUF\\lowvram\\build_cards.py",
+   "dst": "lowvram/build_cards.py",
+   "message": "Add lowvram/build_cards.py"
+  },
+  {
+   "src": "G:\\LLM\\ARRANCORE\\_cascade\\stage\\DFlash2-Cascade-3-30B-A3B-SWIM-VRAMfree-M-GGUF\\tensor-allocation.md",
+   "dst": "tensor-allocation.md",
+   "message": "Add tensor-allocation.md"
+  }
+ ],
+ "needles": [
+  "Quick start",
+  "Pick a card",
+  "Why it works",
+  "What we measured",
+  "Methodology",
+  "Files and SHA-256",
+  "License",
+  "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+  "leventct/Nemotron-Labs-Cascade-3-30B-A3B-DFlash2",
+  "importance matrix",
+  "diagrams/vram.svg",
+  "diagrams/speed.svg",
+  "github.com/vmfu/DFlash2-Cascade-3-30B-A3B-SWIM-VRAMfree-M-GGUF",
+  "b13724",
+  "DFlash2-Cascade-3-30B-A3B-SWIM-VRAMfree-reference-GGUF.gguf",
+  "DFlash2-Cascade-3-30B-A3B-SWIM-VRAMfree-L-GGUF.gguf",
+  "DFlash2-Cascade-3-30B-A3B-SWIM-VRAMfree-M-GGUF.gguf",
+  "DFlash2-Cascade-3-30B-A3B-SWIM-VRAMfree-candidate-combo3-GGUF.gguf",
+  "2de9735b6514d2b6",
+  "f621167dd2935947",
+  "83ab72feac3a292b",
+  "20edb49c1801a52a"
+ ],
+ "tags": [
+  "speculative-decoding",
+  "dflash2",
+  "drafter",
+  "draft-model",
+  "cascade-3",
+  "nemotron",
+  "nvidia",
+  "swim",
+  "vramfree",
+  "gguf"
+ ]
+}

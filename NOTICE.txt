@@ -1,0 +1,6 @@
+DFlash2-Cascade-3-30B-A3B-SWIM-VRAMfree-M-GGUF
+
+Derivative work. License: OpenMDW-1.1 (LICENSE.md).
+Target model: nvidia/Nemotron-Labs-Cascade-3-30B-A3B (OpenMDW-1.1).
+Draft model: leventct/Nemotron-Labs-Cascade-3-30B-A3B-DFlash2 (DFlash2DraftModel, OpenMDW-1.1), trained on outputs of the target.
+This repository: GGUF conversion of the draft, tensor-wise quantization layouts (SWIM), the importance matrix, measurements and text - ARRANCORE. No training, no new weights.

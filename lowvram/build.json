@@ -1,0 +1,100 @@
+{
+ "source": {
+  "safetensors": "79bee6fb7c61b70ca9e0ed567c51ff217325c29df36a0f5e80062f97f6c77590",
+  "config": "1b4840aef864b63ba848f1c5cbbde44f5b3a12072d1e81b2d24b7b914ed1bafd",
+  "converted": {
+   "tensors": 81,
+   "taps": [
+    21,
+    28,
+    35,
+    44,
+    50
+   ],
+   "bytes": 1064405568,
+   "sha256": "3667a47ebabd789865eca6ebb8c2adfb7cd7a8fac2d97fbe6c70784877d9429e"
+  }
+ },
+ "imatrix": "3010066a5db03739bf3bbb9b19bd0ffb78f1d19d17d1a22f3ac4fa890400e0df",
+ "base_type": "Q4_K",
+ "cards": {
+  "reference": {
+   "file": "DFlash2-Cascade-3-30B-A3B-SWIM-VRAMfree-reference-GGUF.gguf",
+   "bytes": 344117728,
+   "sha256": "2de9735b6514d2b61c3481ec199a8646e8df8917475ad0073d1104c4d7ac88d0",
+   "vram_mib": 320.7,
+   "rules": [],
+   "description": "the plain Q4_K layout of the converted draft (llama-quantize fallbacks: Q5_0 / Q4_0): the reference every card is compared with (320.7 MiB of tensors)",
+   "types": {
+    "F32": 32,
+    "Q4_K": 12,
+    "Q5_0": 37
+   }
+  },
+  "SWIM-L": {
+   "file": "DFlash2-Cascade-3-30B-A3B-SWIM-VRAMfree-L-GGUF.gguf",
+   "bytes": 307238368,
+   "sha256": "f621167dd29359477913743bff668620927af39da1ce5f0637cd4ca07333b91a",
+   "vram_mib": 285.5,
+   "rules": [
+    "blk\\..*\\.ffn_(gate|up|down)\\.weight=Q3_K"
+   ],
+   "description": "FFN down Q3_K, gate/up Q4_0 (fallback), everything else Q4_K/Q5_0: 285.5 MiB, -11.0 % (parity, 9 pairs)",
+   "types": {
+    "F32": 32,
+    "Q3_K": 5,
+    "Q4_0": 10,
+    "Q4_K": 7,
+    "Q5_0": 27
+   }
+  },
+  "SWIM-M": {
+   "file": "DFlash2-Cascade-3-30B-A3B-SWIM-VRAMfree-M-GGUF.gguf",
+   "bytes": 257274624,
+   "sha256": "83ab72feac3a292bc9dbd790d30c22460959502ec06e273ba811d50eea10c0ba",
+   "vram_mib": 237.8,
+   "rules": [
+    "blk\\..*\\.attn_output\\.weight=IQ3_XXS",
+    "blk\\..*\\.attn_(q|k|v)\\.weight=IQ4_NL",
+    "fc\\.weight=IQ4_NL",
+    "blk\\..*\\.(attn|ffn)_conv_proj\\.weight=IQ4_NL",
+    "selector_hidden\\.weight=IQ4_NL",
+    "selector_(predecessor|successor)\\.weight=Q3_K",
+    "blk\\..*\\.ffn_down\\.weight=IQ2_XXS",
+    "blk\\..*\\.ffn_(gate|up)\\.weight=IQ4_NL"
+   ],
+   "description": "attention output IQ3_XXS, attention q/k/v, fc, conv, selector_hidden IQ4_NL, selectors Q3_K, FFN down IQ2_XXS, gate/up IQ4_NL (all IQ types with the importance matrix): 237.8 MiB, -25.8 % vs the reference, -28.1 % vs the official Q4_K_M (parity with the reference on 12 pairs, agents -0.4 %, lossless identical to the reference)",
+   "types": {
+    "F32": 32,
+    "IQ2_XXS": 5,
+    "IQ3_XXS": 5,
+    "IQ4_NL": 37,
+    "Q3_K": 2
+   }
+  },
+  "candidate-combo3": {
+   "file": "DFlash2-Cascade-3-30B-A3B-SWIM-VRAMfree-candidate-combo3-GGUF.gguf",
+   "bytes": 259941120,
+   "sha256": "20edb49c1801a52ab51bb589465463b0b3e9193f33eb1920801c8dbc1f289f78",
+   "vram_mib": 240.4,
+   "rules": [
+    "blk\\..*\\.attn_output\\.weight=Q3_K",
+    "blk\\..*\\.attn_(q|k|v)\\.weight=Q4_0",
+    "fc\\.weight=Q4_0",
+    "blk\\..*\\.(attn|ffn)_conv_proj\\.weight=Q4_0",
+    "selector_(predecessor|successor)\\.weight=Q3_K",
+    "blk\\..*\\.ffn_down\\.weight=IQ2_XXS",
+    "blk\\..*\\.ffn_(gate|up)\\.weight=IQ4_NL"
+   ],
+   "description": "same idea with Q3_K/Q4_0 instead of the IQ types: 240.4 MiB, -25.0 % (parity on 12 pairs, -0.6 %)",
+   "types": {
+    "F32": 32,
+    "IQ2_XXS": 5,
+    "IQ4_NL": 10,
+    "Q3_K": 7,
+    "Q4_0": 26,
+    "Q5_0": 1
+   }
+  }
+ }
+}
