@@ -11,7 +11,12 @@ tags: [speculative-decoding, dflash2, drafter, draft-model, cascade-3, nemotron,
 
 # DFlash2-Cascade-3-30B-A3B-SWIM-VRAMfree-M-GGUF — −25.8 % drafter VRAM at parity
 
-[![Downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fhuggingface.co%2Fapi%2Fmodels%2FARRANCORE%2FDFlash2-Cascade-3-30B-A3B-SWIM-VRAMfree-M-GGUF&query=%24.downloads&label=downloads&color=yellow)](https://huggingface.co/ARRANCORE/DFlash2-Cascade-3-30B-A3B-SWIM-VRAMfree-M-GGUF)
+[![License](https://img.shields.io/badge/license-OpenMDW%201.1-blue)](https://huggingface.co/ARRANCORE/DFlash2-Cascade-3-30B-A3B-SWIM-VRAMfree-M-GGUF/blob/main/LICENSE.md)
+[![llama.cpp](https://img.shields.io/badge/runtime-llama.cpp%20%2B%20forks-green)](https://github.com/ggml-org/llama.cpp)
+[![GGUF](https://img.shields.io/badge/format-GGUF-lightgrey)](https://huggingface.co/docs/hub/gguf)
+[![Target](https://img.shields.io/badge/target-Cascade%203%2030B%20A3B-orange)](https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B)
+[![Code](https://img.shields.io/badge/build%20code-GitHub-black)](https://github.com/vmfu/DFlash2-Cascade-3-30B-A3B-SWIM-VRAMfree-M-GGUF)
+[![Downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fhuggingface.co%2Fapi%2Fmodels%2FARRANCORE%2FDFlash2-Cascade-3-30B-A3B-SWIM-VRAMfree-M-GGUF&query=%24.downloads&label=downloads&color=yellow)](https://huggingface.co/ARRANCORE/DFlash2-Cascade-3-30B-A3B-SWIM-VRAMfree-M-GGUF?tab=downloads)
 
 A tensor-wise requantization of the [leventct DFlash2 drafter](https://huggingface.co/leventct/Nemotron-Labs-Cascade-3-30B-A3B-DFlash2) (528M params, BF16, block 8) for `nvidia/Nemotron-Labs-Cascade-3-30B-A3B`, converted to GGUF and measured on llama.cpp b13724 (stock — the tap is upstream). No training, no new weights: every card is the official body with a per-group allocation (SWIM: Surgical Weight-wise Imatrix Mixed-precision).
 
