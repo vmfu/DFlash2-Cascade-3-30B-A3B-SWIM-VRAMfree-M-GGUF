@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01 20:33:12",
+ "generated": "2027-01-01 20:51:27",
  "preflight": {
   "time": "2026-12-29 03:15:16",
   "task": "W0",
@@ -18,26 +18,26 @@
   },
   "trunk_decode_think_off": {
    "contract_T1.0_top_p0.95_topk-1": {
-    "ml-code": 157.7,
-    "ml-code-2": 154.9,
-    "ml-prose": 139.1,
-    "ml-prose-2": 126.8
+    "en-code": 157.7,
+    "ml-code": 154.9,
+    "en-prose": 139.1,
+    "ml-prose": 126.8
    },
    "contract_top_k20": {
-    "ml-code": 215.9,
-    "ml-code-2": 215.0,
-    "ml-prose": 215.6
+    "en-code": 215.9,
+    "ml-code": 215.0,
+    "en-prose": 215.6
    },
    "greedy": {
-    "ml-code": 214.7,
-    "ml-prose": 214.1,
-    "ml-code-2": 214.4,
-    "ml-prose-2": 212.8
+    "en-code": 214.7,
+    "en-prose": 214.1,
+    "ml-code": 214.4,
+    "ml-prose": 212.8
    },
    "greedy_think_on_700": {
-    "ml-prose": 219.2,
-    "ml-prose-2": 217.1,
-    "ml-code": 219.0
+    "en-prose": 219.2,
+    "ml-prose": 217.1,
+    "en-code": 219.0
    }
   },
   "engine": "nemotap (b13724 69018f9 + imatrix collector; немочонк-тап не активен)",
@@ -155,19 +155,19 @@
   "materials": "en-code, ru-code, en-prose (400 токенов), 1 рестарт",
   "table": {
    "trunk-s": {
-    "ml-code": {
+    "en-code": {
      "tau": null,
      "decode": 163.6,
      "acc": 0.0,
      "speedup_vs_trunk": null
     },
-    "ml-code-2": {
+    "ml-code": {
      "tau": null,
      "decode": 158.8,
      "acc": 0.0,
      "speedup_vs_trunk": null
     },
-    "ml-prose": {
+    "en-prose": {
      "tau": null,
      "decode": 159.9,
      "acc": 0.0,
@@ -175,21 +175,21 @@
     }
    },
    "n7g": {
-    "ml-code": {
+    "en-code": {
      "tau": 3.8,
      "decode": 265.3,
      "acc": 40.2,
      "speedup_vs_trunk": 1.236,
      "base": "trunk-greedy"
     },
-    "ml-code-2": {
+    "ml-code": {
      "tau": 2.66,
      "decode": 195.8,
      "acc": 23.8,
      "speedup_vs_trunk": 0.913,
      "base": "trunk-greedy"
     },
-    "ml-prose": {
+    "en-prose": {
      "tau": 1.8472222222222223,
      "decode": 139.3,
      "acc": 12.2,
@@ -198,21 +198,21 @@
     }
    },
    "n7p": {
-    "ml-code": {
+    "en-code": {
      "tau": 2.642384105960265,
      "decode": 150.7,
      "acc": 23.7,
      "speedup_vs_trunk": 0.921,
      "base": "trunk-s"
     },
-    "ml-code-2": {
+    "ml-code": {
      "tau": 1.8302752293577982,
      "decode": 111.6,
      "acc": 12.0,
      "speedup_vs_trunk": 0.703,
      "base": "trunk-s"
     },
-    "ml-prose": {
+    "en-prose": {
      "tau": 1.5405405405405406,
      "decode": 100.2,
      "acc": 7.8,
@@ -221,21 +221,21 @@
     }
    },
    "n5g": {
-    "ml-code": {
+    "en-code": {
      "tau": 3.439655172413793,
      "decode": 265.1,
      "acc": 48.9,
      "speedup_vs_trunk": 1.235,
      "base": "trunk-greedy"
     },
-    "ml-code-2": {
+    "ml-code": {
      "tau": 2.5414012738853504,
      "decode": 203.2,
      "acc": 31.0,
      "speedup_vs_trunk": 0.948,
      "base": "trunk-greedy"
     },
-    "ml-prose": {
+    "en-prose": {
      "tau": 1.8472222222222223,
      "decode": 153.6,
      "acc": 17.1,
@@ -244,21 +244,21 @@
     }
    },
    "n5p": {
-    "ml-code": {
+    "en-code": {
      "tau": 3.022727272727273,
      "decode": 175.9,
      "acc": 40.6,
      "speedup_vs_trunk": 1.075,
      "base": "trunk-s"
     },
-    "ml-code-2": {
+    "ml-code": {
      "tau": 1.9134615384615383,
      "decode": 125.8,
      "acc": 18.4,
      "speedup_vs_trunk": 0.792,
      "base": "trunk-s"
     },
-    "ml-prose": {
+    "en-prose": {
      "tau": 1.5018867924528303,
      "decode": 104.2,
      "acc": 10.1,
@@ -267,21 +267,21 @@
     }
    },
    "n3g": {
-    "ml-code": {
+    "en-code": {
      "tau": 2.7832167832167833,
      "decode": 249.4,
      "acc": 59.4,
      "speedup_vs_trunk": 1.162,
      "base": "trunk-greedy"
     },
-    "ml-code-2": {
+    "ml-code": {
      "tau": 2.145161290322581,
      "decode": 196.3,
      "acc": 38.3,
      "speedup_vs_trunk": 0.916,
      "base": "trunk-greedy"
     },
-    "ml-prose": {
+    "en-prose": {
      "tau": 1.6446280991735538,
      "decode": 156.1,
      "acc": 21.5,
@@ -290,21 +290,21 @@
     }
    },
    "n3p": {
-    "ml-code": {
+    "en-code": {
      "tau": 2.3832335329341316,
      "decode": 163.5,
      "acc": 46.1,
      "speedup_vs_trunk": 0.999,
      "base": "trunk-s"
     },
-    "ml-code-2": {
+    "ml-code": {
      "tau": 1.7456140350877192,
      "decode": 130.7,
      "acc": 25.0,
      "speedup_vs_trunk": 0.823,
      "base": "trunk-s"
     },
-    "ml-prose": {
+    "en-prose": {
      "tau": 1.4888059701492538,
      "decode": 101.4,
      "acc": 16.4,
@@ -313,21 +313,21 @@
     }
    },
    "n7g-pmin03": {
-    "ml-code": {
+    "en-code": {
      "tau": 3.5636363636363635,
      "decode": 210.9,
      "acc": 46.0,
      "speedup_vs_trunk": 0.982,
      "base": "trunk-greedy"
     },
-    "ml-code-2": {
+    "ml-code": {
      "tau": 3.2149532710280373,
      "decode": 159.9,
      "acc": 44.8,
      "speedup_vs_trunk": 0.746,
      "base": "trunk-greedy"
     },
-    "ml-prose": {
+    "en-prose": {
      "tau": 1.8563829787234043,
      "decode": 104.5,
      "acc": 21.3,
@@ -336,21 +336,21 @@
     }
    },
    "n7p-pmin03": {
-    "ml-code": {
+    "en-code": {
      "tau": 3.2711864406779663,
      "decode": 142.8,
      "acc": 39.0,
      "speedup_vs_trunk": 0.873,
      "base": "trunk-s"
     },
-    "ml-code-2": {
+    "ml-code": {
      "tau": 2.6384615384615384,
      "decode": 110.8,
      "acc": 31.2,
      "speedup_vs_trunk": 0.698,
      "base": "trunk-s"
     },
-    "ml-prose": {
+    "en-prose": {
      "tau": 1.71,
      "decode": 82.2,
      "acc": 17.0,
@@ -359,21 +359,21 @@
     }
    },
    "n7p-prob": {
-    "ml-code": {
+    "en-code": {
      "tau": 2.905109489051095,
      "decode": 159.5,
      "acc": 27.3,
      "speedup_vs_trunk": 0.975,
      "base": "trunk-s"
     },
-    "ml-code-2": {
+    "ml-code": {
      "tau": 1.7733333333333334,
      "decode": 106.0,
      "acc": 11.1,
      "speedup_vs_trunk": 0.668,
      "base": "trunk-s"
     },
-    "ml-prose": {
+    "en-prose": {
      "tau": 1.821917808219178,
      "decode": 110.8,
      "acc": 11.8,
@@ -382,19 +382,19 @@
     }
    },
    "trunk-k20": {
-    "ml-code": {
+    "en-code": {
      "tau": null,
      "decode": 215.9,
      "acc": 0.0,
      "speedup_vs_trunk": null
     },
-    "ml-code-2": {
+    "ml-code": {
      "tau": null,
      "decode": 215.0,
      "acc": 0.0,
      "speedup_vs_trunk": null
     },
-    "ml-prose": {
+    "en-prose": {
      "tau": null,
      "decode": 215.6,
      "acc": 0.0,
@@ -402,21 +402,21 @@
     }
    },
    "n7p-k20": {
-    "ml-code": {
+    "en-code": {
      "tau": 3.8,
      "decode": 267.2,
      "acc": 40.1,
      "speedup_vs_trunk": 1.238,
      "base": "trunk-k20"
     },
-    "ml-code-2": {
+    "ml-code": {
      "tau": 1.6024096385542168,
      "decode": 122.9,
      "acc": 8.6,
      "speedup_vs_trunk": 0.572,
      "base": "trunk-k20"
     },
-    "ml-prose": {
+    "en-prose": {
      "tau": 1.5405405405405406,
      "decode": 117.9,
      "acc": 7.8,
@@ -425,25 +425,25 @@
     }
    },
    "trunk-greedy": {
-    "ml-code": {
+    "en-code": {
      "tau": null,
      "decode": 214.7,
      "acc": 0.0,
      "speedup_vs_trunk": null
     },
-    "ml-prose": {
+    "en-prose": {
      "tau": null,
      "decode": 214.1,
      "acc": 0.0,
      "speedup_vs_trunk": null
     },
-    "ml-code-2": {
+    "ml-code": {
      "tau": null,
      "decode": 214.4,
      "acc": 0.0,
      "speedup_vs_trunk": null
     },
-    "ml-prose-2": {
+    "ml-prose": {
      "tau": null,
      "decode": 212.8,
      "acc": 0.0,
@@ -451,19 +451,19 @@
     }
    },
    "trunk-greedy-think": {
-    "ml-prose": {
+    "en-prose": {
      "tau": null,
      "decode": 219.2,
      "acc": 0.0,
      "speedup_vs_trunk": null
     },
-    "ml-prose-2": {
+    "ml-prose": {
      "tau": null,
      "decode": 217.1,
      "acc": 0.0,
      "speedup_vs_trunk": null
     },
-    "ml-code": {
+    "en-code": {
      "tau": null,
      "decode": 219.0,
      "acc": 0.0,
@@ -471,21 +471,21 @@
     }
    },
    "n7g-think": {
-    "ml-prose": {
+    "en-prose": {
      "tau": 2.266233766233766,
      "decode": 170.7,
      "acc": 18.1,
      "speedup_vs_trunk": 0.779,
      "base": "trunk-greedy-think"
     },
-    "ml-prose-2": {
+    "ml-prose": {
      "tau": 1.832020997375328,
      "decode": 140.9,
      "acc": 12.0,
      "speedup_vs_trunk": 0.649,
      "base": "trunk-greedy-think"
     },
-    "ml-code": {
+    "en-code": {
      "tau": 2.4839857651245554,
      "decode": 184.6,
      "acc": 21.2,
@@ -494,13 +494,13 @@
     }
    },
    "n7g-think-s": {
-    "ml-prose": {
+    "en-prose": {
      "tau": 1.6035714285714286,
      "decode": 97.4,
      "acc": 8.6,
      "speedup_vs_trunk": null
     },
-    "ml-code": {
+    "en-code": {
      "tau": 3.1433566433566433,
      "decode": 168.6,
      "acc": 30.7,
@@ -508,21 +508,21 @@
     }
    },
    "ll-n7g": {
-    "ml-code": {
+    "en-code": {
      "tau": 3.2975206611570247,
      "decode": 237.3,
      "acc": 32.9,
      "speedup_vs_trunk": 1.105,
      "base": "trunk-greedy"
     },
-    "ml-prose": {
+    "en-prose": {
      "tau": 1.6024096385542168,
      "decode": 122.8,
      "acc": 8.7,
      "speedup_vs_trunk": 0.574,
      "base": "trunk-greedy"
     },
-    "ml-code-2": {
+    "ml-code": {
      "tau": 2.347058823529412,
      "decode": 174.3,
      "acc": 19.3,
@@ -531,19 +531,19 @@
     }
    },
    "n7g-once": {
-    "ml-code": {
+    "en-code": {
      "tau": 3.8,
      "decode": 261.8,
      "acc": 40.2,
      "speedup_vs_trunk": null
     },
-    "ml-prose": {
+    "en-prose": {
      "tau": 1.8472222222222223,
      "decode": 133.9,
      "acc": 12.2,
      "speedup_vs_trunk": null
     },
-    "ml-code-2": {
+    "ml-code": {
      "tau": 2.66,
      "decode": 187.9,
      "acc": 23.8,
@@ -575,19 +575,19 @@
     52
    ],
    "greedy": {
-    "ml-code": {
+    "en-code": {
      "tau": 3.2975206611570247,
      "decode": 237.3,
      "acc": 32.9,
      "speedup_vs_trunk": 1.105
     },
-    "ml-prose": {
+    "en-prose": {
      "tau": 1.6024096385542168,
      "decode": 122.8,
      "acc": 8.7,
      "speedup_vs_trunk": 0.574
     },
-    "ml-code-2": {
+    "ml-code": {
      "tau": 2.347058823529412,
      "decode": 174.3,
      "acc": 19.3,
@@ -604,72 +604,72 @@
   },
   "conclusion": "на стволе 2,46 bpw драфтер ускоряет только код think-off (×1,22–1,24) и тормозит прозу (τ 1,6–1,9 < безубыточных 2,9); thinking on — хуже (код ×0,84, проза ×0,65–0,78)",
   "best_speedup": {
-   "ml-code": [
+   "en-code": [
     "n7p-k20",
     1.238
    ],
-   "ml-code-2": [
+   "ml-code": [
     "n5g",
     0.948
    ],
-   "ml-prose": [
+   "en-prose": [
     "n7g-think",
     0.779
    ]
   },
   "ub_kv_sweep_combo3b_contract": {
    "ub256": {
-    "ml-code": {
+    "en-code": {
      "tau": 3.62,
      "decode": 155.0
     },
-    "ml-code-2": {
+    "ml-code": {
      "tau": 2.0,
      "decode": 115.4
     },
-    "ml-prose": {
+    "en-prose": {
      "tau": 1.46,
      "decode": 88.1
     }
    },
    "ub512": {
-    "ml-code": {
+    "en-code": {
      "tau": 2.91,
      "decode": 159.5
     },
-    "ml-code-2": {
+    "ml-code": {
      "tau": 1.66,
      "decode": 101.9
     },
-    "ml-prose": {
+    "en-prose": {
      "tau": 1.59,
      "decode": 100.6
     }
    },
    "kvq8": {
-    "ml-code": {
+    "en-code": {
      "tau": 3.07,
      "decode": 155.1
     },
-    "ml-code-2": {
+    "ml-code": {
      "tau": 1.85,
      "decode": 107.6
     },
-    "ml-prose": {
+    "en-prose": {
      "tau": 1.54,
      "decode": 97.3
     }
    },
    "kvq4": {
-    "ml-code": {
+    "en-code": {
      "tau": 2.69,
      "decode": 148.9
     },
-    "ml-code-2": {
+    "ml-code": {
      "tau": 2.36,
      "decode": 135.7
     },
-    "ml-prose": {
+    "en-prose": {
      "tau": 1.52,
      "decode": 93.7
     }
@@ -702,21 +702,21 @@
     "sha256": "2de9735b6514d2b61c3481ec199a8646e8df8917475ad0073d1104c4d7ac88d0",
     "cells": [
      {
-      "material": "ml-code",
+      "material": "en-code",
       "tau": 3.8,
       "acc": 40.2,
       "decode_tps": 262.4,
       "ct": 400
      },
      {
-      "material": "ml-prose",
+      "material": "en-prose",
       "tau": 1.8472222222222223,
       "acc": 12.2,
       "decode_tps": 138.7,
       "ct": 400
      },
      {
-      "material": "ml-code-2",
+      "material": "ml-code",
       "tau": 2.66,
       "acc": 23.8,
       "decode_tps": 192.7,
@@ -741,21 +741,21 @@
     "sha256": "a039aee9f700a29231493a4af75983e7a3149b7622c8953c7d7ceae1e291ac73",
     "cells": [
      {
-      "material": "ml-code",
+      "material": "en-code",
       "tau": 3.6272727272727274,
       "acc": 37.6,
       "decode_tps": 251.7,
       "ct": 400
      },
      {
-      "material": "ml-prose",
+      "material": "en-prose",
       "tau": 1.8732394366197183,
       "acc": 12.6,
       "decode_tps": 141.1,
       "ct": 400
      },
      {
-      "material": "ml-code-2",
+      "material": "ml-code",
       "tau": 2.5414012738853504,
       "acc": 22.1,
       "decode_tps": 185.0,
@@ -780,21 +780,21 @@
     "sha256": "3b38a8f93547f6dbe060e2d77be5fb534e827e0cd3912bfff775a72cbcc04c80",
     "cells": [
      {
-      "material": "ml-code",
+      "material": "en-code",
       "tau": 3.4695652173913043,
       "acc": 35.3,
       "decode_tps": 244.6,
       "ct": 400
      },
      {
-      "material": "ml-prose",
+      "material": "en-prose",
       "tau": 1.8054298642533937,
       "acc": 11.6,
       "decode_tps": 137.3,
       "ct": 400
      },
      {
-      "material": "ml-code-2",
+      "material": "ml-code",
       "tau": 2.5414012738853504,
       "acc": 22.1,
       "decode_tps": 187.7,
@@ -861,19 +861,19 @@
   },
   "taps_verdict": "p1/p0/pm в шуме (2,61–2,78): индексация тапа не различима — оставляем p1 (конвенция upstream, как у LeVraiCNL)",
   "q4k_acceptance_greedy_think_off": {
-   "ml-code": {
+   "en-code": {
     "tau": 3.8,
     "decode": 261.8,
     "acc": 40.2,
     "speedup_vs_trunk": 1.6
    },
-   "ml-prose": {
+   "en-prose": {
     "tau": 1.8472222222222223,
     "decode": 133.9,
     "acc": 12.2,
     "speedup_vs_trunk": 0.837
    },
-   "ml-code-2": {
+   "ml-code": {
     "tau": 2.66,
     "decode": 187.9,
     "acc": 23.8,
@@ -12270,20 +12270,20 @@
   },
   "lossless": {
    "card": [
-    "NEAR-TIE ml-code: общий префикс 406 симв. (~101 токенов), длины 1195/1200",
-    "NEAR-TIE ml-code-3: общий префикс 975 симв. (~243 токенов), длины 1059/1064",
-    "NEAR-TIE ml-prose-2: общий префикс 348 симв. (~87 токенов), длины 1261/1265",
-    "NEAR-TIE ml-prose-3: общий префикс 155 симв. (~38 токенов), длины 1256/1273",
-    "EARLY-DIVERGE ml-prose: общий префикс 108 симв. (~27 токенов), длины 1231/1283",
-    "LOSSLESS: совпало 1/6 ['ml-code-2']; почти-ничья 4; ранние расхождения 1"
+    "NEAR-TIE en-code: общий префикс 406 симв. (~101 токенов), длины 1195/1200",
+    "NEAR-TIE en-code-2: общий префикс 975 симв. (~243 токенов), длины 1059/1064",
+    "NEAR-TIE ml-prose: общий префикс 348 симв. (~87 токенов), длины 1261/1265",
+    "NEAR-TIE ml-prose-2: общий префикс 155 симв. (~38 токенов), длины 1256/1273",
+    "EARLY-DIVERGE en-prose: общий префикс 108 симв. (~27 токенов), длины 1231/1283",
+    "LOSSLESS: совпало 1/6 ['ml-code']; почти-ничья 4; ранние расхождения 1"
    ],
    "b0": [
-    "NEAR-TIE ml-code: общий префикс 406 симв. (~101 токенов), длины 1195/1200",
-    "NEAR-TIE ml-code-3: общий префикс 975 симв. (~243 токенов), длины 1059/1064",
-    "NEAR-TIE ml-prose-2: общий префикс 348 симв. (~87 токенов), длины 1261/1265",
-    "NEAR-TIE ml-prose-3: общий префикс 155 симв. (~38 токенов), длины 1256/1277",
-    "EARLY-DIVERGE ml-prose: общий префикс 108 симв. (~27 токенов), длины 1231/1283",
-    "LOSSLESS: совпало 1/6 ['ml-code-2']; почти-ничья 4; ранние расхождения 1"
+    "NEAR-TIE en-code: общий префикс 406 симв. (~101 токенов), длины 1195/1200",
+    "NEAR-TIE en-code-2: общий префикс 975 симв. (~243 токенов), длины 1059/1064",
+    "NEAR-TIE ml-prose: общий префикс 348 симв. (~87 токенов), длины 1261/1265",
+    "NEAR-TIE ml-prose-2: общий префикс 155 симв. (~38 токенов), длины 1256/1277",
+    "EARLY-DIVERGE en-prose: общий префикс 108 симв. (~27 токенов), длины 1231/1283",
+    "LOSSLESS: совпало 1/6 ['ml-code']; почти-ничья 4; ранние расхождения 1"
    ],
    "same_class_as_b0": true,
    "early_diverge": 1,
@@ -12298,28 +12298,28 @@
   "level": "M",
   "speed_vs_trunk": {
    "s": {
-    "ml-code": {
+    "en-code": {
      "trunk": 162.9,
      "pair": 153.5,
      "tau": 2.74,
      "speedup": 0.942,
      "n": 2
     },
-    "ml-code-2": {
+    "ml-code": {
      "trunk": 154.1,
      "pair": 107.0,
      "tau": 1.76,
      "speedup": 0.694,
      "n": 2
     },
-    "ml-prose": {
+    "en-prose": {
      "trunk": 157.6,
      "pair": 95.4,
      "tau": 1.53,
      "speedup": 0.605,
      "n": 2
     },
-    "ml-prose-2": {
+    "ml-prose": {
      "trunk": 120.7,
      "pair": 66.8,
      "tau": 1.09,
@@ -12328,28 +12328,28 @@
     }
    },
    "k20": {
-    "ml-code": {
+    "en-code": {
      "trunk": 214.5,
      "pair": 209.6,
      "tau": 2.92,
      "speedup": 0.977,
      "n": 2
     },
-    "ml-code-2": {
+    "ml-code": {
      "trunk": 212.1,
      "pair": 123.0,
      "tau": 1.61,
      "speedup": 0.58,
      "n": 2
     },
-    "ml-prose": {
+    "en-prose": {
      "trunk": 212.3,
      "pair": 120.3,
      "tau": 1.58,
      "speedup": 0.567,
      "n": 2
     },
-    "ml-prose-2": {
+    "ml-prose": {
      "trunk": 213.8,
      "pair": 90.2,
      "tau": 1.13,
@@ -12358,28 +12358,28 @@
     }
    },
    "g": {
-    "ml-code": {
+    "en-code": {
      "trunk": 214.4,
      "pair": 255.1,
      "tau": 3.63,
      "speedup": 1.19,
      "n": 2
     },
-    "ml-code-2": {
+    "ml-code": {
      "trunk": 214.3,
      "pair": 192.3,
      "tau": 2.61,
      "speedup": 0.897,
      "n": 2
     },
-    "ml-prose": {
+    "en-prose": {
      "trunk": 213.8,
      "pair": 137.9,
      "tau": 1.81,
      "speedup": 0.645,
      "n": 2
     },
-    "ml-prose-2": {
+    "ml-prose": {
      "trunk": 214.9,
      "pair": 91.8,
      "tau": 1.15,

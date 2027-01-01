@@ -26,7 +26,7 @@ A tensor-wise requantization of the [leventct DFlash2 drafter](https://huggingfa
 
 **83 MiB of drafter VRAM returned at strict parity** with the plain Q4_K layout (12 pairs, greedy, n_max 7): Δτ −0.6 % (5+/7−) to the reference; −28.1 % vs the official Q4_K_M of the same draft; agent tool-call trajectories −0.4 %; lossless identical to the reference. That is ≈ 14k tokens of f16 context on this target (6 attention layers, 6 KiB per token) or the same amount of MoE compute headroom.
 
-**Speed on the target we measured — a bonus, not the point.** Trunk `netprojects` LayerFit-Q2_0 (2.46 bpw), RTX 4070 Ti SUPER, thinking off, 2 restarts × 4 materials. Under NVIDIA's sampling contract (temperature 1.0, top_p 0.95, top_k −1) the draft gives **no speed-up**: ×0.94 (ml-code), ×0.69 (ml-code-2), ×0.60 (ml-prose), ×0.55 (ml-prose-2). With greedy decoding ml-code is **×1.19**, everything else slower. Break-even on this 128-expert MoE target is τ ≈ 2.9 and the drafter reaches 3.6–3.8 only on greedy code (its own card reports 4.02 on a BF16 teacher). Use the draft where it pays — greedy code, or a less quantized target — and use this card to spend 83 MiB less on it.
+**Speed on the target we measured — a bonus, not the point.** Trunk `netprojects` LayerFit-Q2_0 (2.46 bpw), RTX 4070 Ti SUPER, thinking off, 2 restarts × 4 materials. Under NVIDIA's sampling contract (temperature 1.0, top_p 0.95, top_k −1) the draft gives **no speed-up**: ×0.94 (en-code), ×0.69 (ml-code), ×0.60 (en-prose), ×0.55 (ml-prose). With greedy decoding en-code is **×1.19**, everything else slower. Break-even on this 128-expert MoE target is τ ≈ 2.9 and the drafter reaches 3.6–3.8 only on greedy code (its own card reports 4.02 on a BF16 teacher). Use the draft where it pays — greedy code, or a less quantized target — and use this card to spend 83 MiB less on it.
 
 ## Quick start
 
@@ -63,11 +63,11 @@ Two lane notes we measured: `--top-k 20` instead of `-1` makes the trunk 163 →
 
 ## What we measured (and what we did not)
 
-Materials: `ml-code` / `ml-prose` are multilingual code and prose prompts (languages are not named; `-2` = the second prompt of that kind).
+Materials: `ml-code` / `ml-prose` are multilingual (non-English) prompts, languages not named; `en-code` / `en-prose` are English prompts; `-2` = the second prompt of that kind.
 
-- Target `netprojects` LayerFit-Q2_0 (sha256 `e380f1c09332118e…`), RTX 4070 Ti SUPER 16 GB, llama.cpp b13724. The reference layout accepts **τ 3.63** on ml-code, 2.61 on ml-code-2, 1.81 on ml-prose (greedy, n_max 7) — **−9.7 % vs the 4.02 the drafter's own card reports on a BF16 teacher**: a 2.5-bit target hands the draft features it was not trained on. Every card here is compared with the reference on the same lane.
+- Target `netprojects` LayerFit-Q2_0 (sha256 `e380f1c09332118e…`), RTX 4070 Ti SUPER 16 GB, llama.cpp b13724. The reference layout accepts **τ 3.63** on en-code, 2.61 on ml-code, 1.81 on en-prose (greedy, n_max 7) — **−9.7 % vs the 4.02 the drafter's own card reports on a BF16 teacher**: a 2.5-bit target hands the draft features it was not trained on. Every card here is compared with the reference on the same lane.
 - Not measured here: a higher-precision target (Q2_0_M, Q8_0, BF16), thinking-on agent sessions at depth, other GPUs.
-- Negative results stay in the record: thinking on makes the draft worse (×0.84 on code, ×0.65–0.78 on prose); `--spec-draft-p-min 0.3` costs more than it saves; the second public drafter (latencylabs, 6 taps) is weaker on the same cells (τ 3.30 vs 3.63 ml-code greedy).
+- Negative results stay in the record: thinking on makes the draft worse (×0.84 on code, ×0.65–0.78 on prose); `--spec-draft-p-min 0.3` costs more than it saves; the second public drafter (latencylabs, 6 taps) is weaker on the same cells (τ 3.30 vs 3.63 en-code greedy).
 
 ![Speed-up vs trunk](diagrams/speed.svg)
 
@@ -76,7 +76,7 @@ Materials: `ml-code` / `ml-prose` are multilingual code and prose prompts (langu
 
 ### Profile (think off, 400 tokens, 1 restart × 3 materials)
 
-| configuration | ml-code | ml-code-2 | ml-prose |
+| configuration | en-code | ml-code | en-prose |
 |---|---:|---:|---:|
 | trunk-s | 164 t/s | 159 t/s | 160 t/s |
 | trunk-k20 | 216 t/s | 215 t/s | 216 t/s |
@@ -115,7 +115,7 @@ Materials: `ml-code` / `ml-prose` are multilingual code and prose prompts (langu
 
 - vs reference: Δτ −0.6 % (5+/7−), PARITY; per-position acceptance 47.1, 31.1, 22.1, 16.1 vs 47.0, 31.6, 23.0, 16.1.
 - agents (tool calls, greedy, once): τ 3.263 vs 3.276 (−0.4 %), decode 243.8 vs 241.9 t/s, 40 vs 40 tool calls — same trajectories.
-- lossless (greedy, draft + target vs target alone, thinking on): 4 near-ties, 1 early divergence (EARLY-DIVERGE ml-prose) — identical classes and prefix lengths to the reference layout: the one early divergence is the engine's on a quantized target, not the card's.
+- lossless (greedy, draft + target vs target alone, thinking on): 4 near-ties, 1 early divergence (EARLY-DIVERGE en-prose) — identical classes and prefix lengths to the reference layout: the one early divergence is the engine's on a quantized target, not the card's.
 - tap indexing (HF id + 1 vs HF id vs −1): τ p1 2.77, p0 2.68, pm 2.60 — within noise; the convention of llama.cpp's converters is kept.
 
 ### Importance matrix
@@ -124,7 +124,7 @@ Materials: `ml-code` / `ml-prose` are multilingual code and prose prompts (langu
 
 ### Speed vs trunk (think off, 2 restarts × 4 materials)
 
-| mode | ml-code | ml-code-2 | ml-prose | ml-prose-2 |
+| mode | en-code | ml-code | en-prose | ml-prose |
 |---|---:|---:|---:|---:|
 | NVIDIA contract | ×0.94 (154/163 t/s, τ 2.74) | ×0.69 (107/154 t/s, τ 1.76) | ×0.60 (95/158 t/s, τ 1.53) | ×0.55 (67/121 t/s, τ 1.09) |
 | contract + top_k 20 | ×0.98 (210/214 t/s, τ 2.92) | ×0.58 (123/212 t/s, τ 1.61) | ×0.57 (120/212 t/s, τ 1.58) | ×0.42 (90/214 t/s, τ 1.13) |
