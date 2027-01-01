@@ -63,6 +63,8 @@ Two lane notes we measured: `--top-k 20` instead of `-1` makes the trunk 163 →
 
 ## What we measured (and what we did not)
 
+Materials: `ml-code` / `ml-prose` are multilingual code and prose prompts (languages are not named; `-2` = the second prompt of that kind).
+
 - Target `netprojects` LayerFit-Q2_0 (sha256 `e380f1c09332118e…`), RTX 4070 Ti SUPER 16 GB, llama.cpp b13724. The reference layout accepts **τ 3.63** on ml-code, 2.61 on ml-code-2, 1.81 on ml-prose (greedy, n_max 7) — **−9.7 % vs the 4.02 the drafter's own card reports on a BF16 teacher**: a 2.5-bit target hands the draft features it was not trained on. Every card here is compared with the reference on the same lane.
 - Not measured here: a higher-precision target (Q2_0_M, Q8_0, BF16), thinking-on agent sessions at depth, other GPUs.
 - Negative results stay in the record: thinking on makes the draft worse (×0.84 on code, ×0.65–0.78 on prose); `--spec-draft-p-min 0.3` costs more than it saves; the second public drafter (latencylabs, 6 taps) is weaker on the same cells (τ 3.30 vs 3.63 ml-code greedy).
