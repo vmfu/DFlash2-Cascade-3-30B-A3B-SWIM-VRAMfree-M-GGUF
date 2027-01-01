@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<rect width="1280" height="720" fill="#ffffff"/>
+<rect x="0" y="0" width="12" height="720" fill="#d97706"/>
+<text x="48" y="64" font-family="Segoe UI, Arial, sans-serif" font-size="22" fill="#52606d">DFlash2 drafter (leventct) for nvidia/Nemotron-Labs-Cascade-3-30B-A3B · FreeVRAM SWIM</text>
+<text x="48" y="104" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="600" fill="#1f2933">DFlash2-Cascade-3-30B-A3B-SWIM-VRAMfree-M-GGUF</text>
+<text x="48" y="238" font-family="Segoe UI, Arial, sans-serif" font-size="96" font-weight="700" fill="#d97706">−25.8 %</text>
+<text x="48" y="284" font-family="Segoe UI, Arial, sans-serif" font-size="26" fill="#1f2933">drafter VRAM at strict parity (SWIM-M) — ×1.19 on code, greedy</text>
+<circle cx="56" cy="329" r="5" fill="#1f2933"/>
+<text x="76" y="336" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#1f2933">×1.19 on code with greedy decoding; prose at parity</text>
+<text x="96" y="366" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#1f2933">(LayerFit-Q2_0, 2 restarts × 4 materials)</text>
+<circle cx="56" cy="401" r="5" fill="#1f2933"/>
+<text x="76" y="408" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#1f2933">12 paired materials: Δτ −0.6 % (5+/7−) — parity; agents</text>
+<text x="96" y="438" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#1f2933">−0.4 %; lossless identical to the reference</text>
+<circle cx="56" cy="473" r="5" fill="#1f2933"/>
+<text x="76" y="480" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#1f2933">No training, no new weights: every tensor is the official</text>
+<text x="96" y="510" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#1f2933">body with a per-group allocation</text>
+<text x="880" y="150" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#52606d">Draft VRAM, MiB of tensors</text>
+<text x="880" y="184" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#1f2933">official Q4_K_M — 330.6 MiB</text>
+<rect x="880" y="192" width="340" height="18" rx="4" fill="#e4e7eb"/>
+<text x="880" y="242" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#1f2933">our Q4_K reference — 320.7 MiB</text>
+<rect x="880" y="250" width="329" height="18" rx="4" fill="#d97706"/>
+<text x="880" y="300" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#1f2933">SWIM-M — 237.8 MiB</text>
+<rect x="880" y="308" width="244" height="18" rx="4" fill="#d97706"/>
+<rect x="48" y="552" width="1184" height="120" rx="10" fill="#f7f8fa" stroke="#e4e7eb"/>
+<text x="72" y="582" font-family="Consolas, Menlo, monospace" font-size="15" fill="#1f2933">llama-server -m Nemotron-Labs-Cascade-3-30B-A3B-LayerFit-Q2_0.gguf -ngl 99 -c 32768 --model-draft</text>
+<text x="72" y="610" font-family="Consolas, Menlo, monospace" font-size="15" fill="#1f2933">DFlash2-Cascade-3-30B-A3B-SWIM-VRAMfree-M-GGUF.gguf --spec-type draft-dflash --spec-draft-n-max 7 --spec-draft-p-min 0</text>
+<text x="72" y="638" font-family="Consolas, Menlo, monospace" font-size="15" fill="#1f2933">--n-gpu-layers-draft 99 --temp 1.0 --top-p 0.95 --top-k -1 --min-p 0 --alias cascade-3-30b</text>
+<text x="48" y="704" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#52606d">ARRANCORE · RTX 4070 Ti SUPER 16 GB · llama.cpp b13724 (stock) · numbers from the run manifests</text>
+</svg>
